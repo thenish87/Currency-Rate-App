@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Exchange App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <main>
+            <h1>Currency Converter</h1>
+            <label for="original-currency-amount">Enter Amount</label>
+            <input type="number" id="original-currency-amount" placeholder="1">
+
+            <div class="currency-box">
+                <div class="currency">
+                    <label for="original-currency">From</label>
+                    <select id="original-currency"></select>
+                </div>
+
+                <div class="swap"><br>⟺</div>
+
+                <div class="currency">
+                    <label for="to">To</label>
+                    <select id="to"></select>
+                </div>
+            </div>
+
+            <button id="btn" class="exchange-btn">Get Exchange Rate</button>
+
+            <div id="result-box">
+                <p id="output-text">Enter amount & select currencies</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

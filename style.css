@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #211c47, #6a5acd, #ff4d4d);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 400px;
+}
+
+main {
+    background: #0e0e1a;
+    padding: 2em;
+    border-radius: 1em;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1em;
+    color: #fff;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+    color: #ccc;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 0.8em;
+    margin-bottom: 1em;
+    border: none;
+    border-radius: 0.5em;
+    background: #1f1f2f;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.currency-box {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 1.5em;
+}
+
+.currency {
+    flex: 1;
+}
+
+.currency select {
+    width: 100%;
+    padding: 0.8em;
+    border: none;
+    border-radius: 0.5em;
+    background: #1f1f2f;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.swap {
+    font-size: 1.5rem;
+    color: #ff4d4d;
+    cursor: pointer;
+}
+
+button#btn.exchange-btn {
+    width: 100%;
+    padding: 0.9em;
+    background: #ff4d4d;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5em;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button#btn.exchange-btn:hover {
+    background: #6a5acd;
+}
+
+#result-box {
+    margin-top: 1.5em;
+    padding: 1em;
+    border-radius: 0.5em;
+    background: #1f1f2f;
+    color: #fff;
+}
